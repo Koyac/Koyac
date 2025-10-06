@@ -1,7 +1,4 @@
 <!-- Header Banner -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Koyac/Koyac/main/assets/banner.png" alt="banner" width="100%" />
-</p>
 
 <h1 align="center">👋 Hi there, I'm <strong>Koya Chubachi</strong></h1>
 
